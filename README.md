@@ -4,7 +4,7 @@ A modern, responsive portfolio website built with Next.js, TypeScript, and Tailw
 
 ## 🚀 Live Demo
 
-[View Portfolio](https://mayurnakum-portfolio.vercel.app)
+[View Portfolio](https://harshil-98-shah.netlify.app)
 
 ## 🛠️ Tech Stack
 
