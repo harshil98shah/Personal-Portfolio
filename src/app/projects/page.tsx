@@ -38,7 +38,7 @@ const Projects = () => {
               <Code className="text-white" size={32} />
             </div>
             <div>
-              <h1 className="text-4xl lg:text-8xl md:text-6xl font-bold text-gray-800">
+              <h1 className="text-2xl lg:text-6xl md:text-4xl font-bold text-gray-800">
                 My <span className="text-purple-600">Best</span> Creations
               </h1>
             </div>

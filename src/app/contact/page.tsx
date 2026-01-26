@@ -1,4 +1,4 @@
-import { Mail,  MapPin, Clock, Send, MessageCircle } from "lucide-react";
+import { Mail,  MapPin, Phone } from "lucide-react";
 import profileImg from "../../../public/profile.jpg";
 import Image from "next/image";
 import Link from "next/link";
@@ -87,6 +87,21 @@ const Contact = () => {
                   </div>
                 </Link>
 
+                <Link
+                  href="tel:+919586095789"
+                  className="group flex items-center gap-4 p-4 bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300 hover:border-purple-200"
+                >
+                  <div className="p-3 bg-purple-100 rounded-lg group-hover:bg-purple-200 transition-colors duration-200">
+                    <Phone className="w-6 h-6 text-purple-600" />
+                  </div>
+                  <div className="text-left">
+                    <p className="text-sm text-gray-500 font-medium">Phone</p>
+                    <p className="text-gray-800 font-semibold">
+                      +91 95860 95789
+                    </p>
+                  </div>
+                </Link>
+
                 {/* Location */}
                 <div className="flex items-center gap-4 p-4 bg-white rounded-xl shadow-sm border border-gray-100">
                   <div className="p-3 bg-purple-100 rounded-lg">
@@ -96,22 +111,7 @@ const Contact = () => {
                     <p className="text-sm text-gray-500 font-medium">
                       Location
                     </p>
-                    <p className="text-gray-800 font-semibold">India</p>
-                  </div>
-                </div>
-
-                {/* Availability */}
-                <div className="flex items-center gap-4 p-4 bg-white rounded-xl shadow-sm border border-gray-100">
-                  <div className="p-3 bg-green-100 rounded-lg">
-                    <Clock className="w-6 h-6 text-green-600" />
-                  </div>
-                  <div className="text-left">
-                    <p className="text-sm text-gray-500 font-medium">
-                      Availability
-                    </p>
-                    <p className="text-gray-800 font-semibold">
-                      Available for new projects
-                    </p>
+                    <p className="text-gray-800 font-semibold">Hyderabad, India</p>
                   </div>
                 </div>
               </div>
@@ -133,42 +133,6 @@ const Contact = () => {
                 <div className="absolute -top-2 -right-2 w-8 h-8 bg-purple-600 rounded-full animate-bounce delay-1000"></div>
                 <div className="absolute -bottom-2 -left-2 w-6 h-6 bg-purple-400 rounded-full animate-bounce delay-1500"></div>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Call to Action Section */}
-      <section className="py-16 animate-fade-in-up delay-800">
-        <div className="bg-gradient-to-r from-purple-50 to-gray-50 rounded-2xl p-8 lg:p-12 border border-purple-100">
-          <div className="text-center">
-            <div className="flex items-center justify-center gap-3 mb-6">
-              <MessageCircle className="w-8 h-8 text-purple-600" />
-              <h2 className="text-2xl lg:text-3xl font-bold text-gray-800">
-                {`Let's`} Start Your Project
-              </h2>
-            </div>
-            <p className="text-gray-600 text-lg mb-8 max-w-2xl mx-auto">
-              Whether you have a specific project in mind or just want to
-              discuss possibilities,
-              {`I'm`} here to help. {`Let's`} create something amazing together!
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
-                href="mailto:harshil98shah@gmail.com"
-                className="group px-8 py-4 bg-purple-600 text-white rounded-xl hover:bg-purple-700 font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-lg flex items-center justify-center gap-2"
-              >
-                <Send className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-200" />
-                Send Message
-              </Link>
-              <Link
-                href="https://mayurnakum-portfolio.vercel.app/harshilShahResume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group px-8 py-4 bg-transparent border-2 border-purple-600 text-purple-600 rounded-xl hover:bg-purple-600 hover:text-white font-semibold transition-all duration-300 transform hover:scale-105 flex items-center gap-2"
-              >
-                Download Resume
-              </Link>
             </div>
           </div>
         </div>

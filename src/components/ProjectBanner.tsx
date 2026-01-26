@@ -4,7 +4,7 @@ import { projectData } from "@/data/projectData";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
-import { ArrowRight, ExternalLink, Github } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 const ProjectBanner = () => {
   // Get the first 3 projects for the banner
@@ -39,36 +39,11 @@ const ProjectBanner = () => {
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                   loading="lazy"
                 />
-
-                {/* Overlay */}
-                <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
-                  <div className="opacity-0 group-hover:opacity-100 transition-all duration-300 flex gap-3">
-                    <Link
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-white text-gray-800 p-2 rounded-full hover:bg-gray-100 transition-colors duration-200"
-                    >
-                      <ExternalLink size={16} />
-                    </Link>
-                    <Link
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-gray-800 text-white p-2 rounded-full hover:bg-gray-900 transition-colors duration-200"
-                    >
-                      <Github size={16} />
-                    </Link>
-                  </div>
-                </div>
               </div>
 
               {/* Project Content */}
               <div className="p-6">
                 <div className="flex items-center justify-between mb-3">
-                  <span className="text-xs font-semibold text-purple-600 bg-purple-50 px-2 py-1 rounded-full">
-                    {project.status}
-                  </span>
                   <span className="text-xs text-gray-500">
                     Project {String(index + 1).padStart(2, "0")}
                   </span>
@@ -76,7 +51,6 @@ const ProjectBanner = () => {
 
                 <h3 className="text-xl font-bold text-gray-800 mb-3 group-hover:text-purple-600 transition-colors duration-300">
                   {project.title}
-                  <span className="text-purple-600">.</span>
                 </h3>
 
                 <p className="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">
@@ -126,13 +100,6 @@ const ProjectBanner = () => {
                   size={20}
                   className="group-hover:translate-x-1 transition-transform duration-200"
                 />
-              </Link>
-
-              <Link
-                href="/contact"
-                className="px-8 py-4 bg-transparent border-2 border-purple-600 text-purple-600 rounded-lg hover:bg-purple-600 hover:text-white font-semibold transition-all duration-200"
-              >
-                Start a Project
               </Link>
             </div>
           </div>

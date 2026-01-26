@@ -41,7 +41,6 @@ const Home = () => {
               <div className="space-y-4">
                 <p className="text-2xl lg:text-3xl text-gray-800 font-medium animate-fade-in-up">
                   Hey, {"I'm"} Harshil{" "}
-                  <span className="inline-block animate-bounce">👋🏻</span>
                 </p>
 
                 {/* Main Heading with Gradient */}

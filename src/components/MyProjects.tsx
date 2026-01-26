@@ -3,8 +3,6 @@
 import { projectData } from "@/data/projectData";
 import Image from "next/image";
 import React from "react";
-import { ExternalLink, Github } from "lucide-react";
-import Link from "next/link";
 
 const MyProjects = () => {
   return (
@@ -24,28 +22,6 @@ const MyProjects = () => {
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 loading="lazy"
               />
-
-              {/* Overlay on hover */}
-              <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
-                <div className="opacity-0 group-hover:opacity-100 transition-all duration-300 flex gap-4">
-                  <Link
-                    href={item.liveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="bg-white text-gray-800 p-3 rounded-full hover:bg-gray-100 transition-colors duration-200"
-                  >
-                    <ExternalLink size={20} />
-                  </Link>
-                  <Link
-                    href={item.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="bg-gray-800 text-white p-3 rounded-full hover:bg-gray-900 transition-colors duration-200"
-                  >
-                    <Github size={20} />
-                  </Link>
-                </div>
-              </div>
             </div>
 
             {/* Project Content */}
@@ -55,15 +31,11 @@ const MyProjects = () => {
                 <span className="text-sm font-semibold text-purple-600 bg-purple-50 px-3 py-1 rounded-full">
                   Project {String(index + 1).padStart(2, "0")}
                 </span>
-                <span className="text-xs text-gray-500 font-medium">
-                  {index === 0 ? "Latest" : "Featured"}
-                </span>
               </div>
 
               {/* Project Title */}
               <h3 className="text-2xl lg:text-3xl font-bold text-gray-800 mb-3 group-hover:text-purple-600 transition-colors duration-300">
                 {item.title}
-                <span className="text-purple-600">.</span>
               </h3>
 
               {/* Project Description */}
@@ -81,38 +53,6 @@ const MyProjects = () => {
                     {tech}
                   </span>
                 ))}
-              </div>
-
-              {/* Project Actions */}
-              <div className="flex items-center justify-between pt-4 border-t border-gray-100">
-                <div className="flex gap-3">
-                  <Link
-                    href={item.liveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-purple-600 hover:text-purple-700 font-semibold text-sm transition-colors duration-200"
-                  >
-                    <ExternalLink size={16} />
-                    Live Demo
-                  </Link>
-                  <Link
-                    href={item.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-gray-600 hover:text-gray-800 font-semibold text-sm transition-colors duration-200"
-                  >
-                    <Github size={16} />
-                    Source Code
-                  </Link>
-                </div>
-
-                {/* Project Status */}
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
-                  <span className="text-xs text-gray-500 font-medium">
-                    {item.status}
-                  </span>
-                </div>
               </div>
             </div>
 
