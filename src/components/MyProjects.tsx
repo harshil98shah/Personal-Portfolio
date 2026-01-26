@@ -122,38 +122,6 @@ const MyProjects = () => {
           </div>
         ))}
       </div>
-
-      {/* Call to Action */}
-      <div className="mt-16 text-center">
-        <div className="bg-gradient-to-r from-purple-50 to-gray-50 rounded-2xl p-8 lg:p-12">
-          <h3 className="text-2xl lg:text-3xl font-bold text-gray-800 mb-4">
-            Ready to Start Your Project?
-          </h3>
-          <p className="text-gray-600 text-lg mb-6 max-w-2xl mx-auto">
-            {` Let's`} work together to bring your ideas to life. {`I'm`} always
-            excited to take on new challenges and create amazing digital
-            experiences.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              href="/contact"
-              className="px-8 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 font-semibold transition-colors duration-200 flex items-center justify-center gap-2"
-            >
-              <ExternalLink size={20} />
-              Start a Project
-            </Link>
-            <Link
-              target="_blank"
-              rel="noopener noreferrer"
-              href="https://github.com/mayurnakum07"
-            >
-              <button className="px-8 py-3 bg-transparent border-2 border-purple-600 text-purple-600 rounded-lg hover:bg-purple-600 hover:text-white font-semibold transition-all duration-200">
-                View More Work
-              </button>
-            </Link>
-          </div>
-        </div>
-      </div>
     </section>
   );
 };

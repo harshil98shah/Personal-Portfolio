@@ -1,16 +1,14 @@
 import MyProjects from "@/components/MyProjects";
 import { Metadata } from "next";
-import { Code, Sparkles, Zap, Shield, Lock } from "lucide-react";
+import { Code, Sparkles, Zap } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Projects | Mayur - Frontend Developer",
+  title: "Projects | Harshil Shah - Frontend Developer",
   description:
-    "Explore projects developed by Mayur, a frontend web developer specializing in React, Next.js, TypeScript, and modern web technologies.",
+    "Explore projects developed by Harshil Shah, a frontend web developer specializing in Angular, TypeScript, and modern web technologies.",
   keywords: [
     "Web Development Projects",
     "Frontend Projects",
-    "React Projects",
-    "Next.js Portfolio",
     "JavaScript Projects",
     "TypeScript Projects",
     "UI/UX Development",
@@ -18,18 +16,6 @@ export const metadata: Metadata = {
     "Responsive Websites",
   ],
   robots: "index, follow",
-  openGraph: {
-    images: "https://i.ibb.co/C5QRJzQF/image.png",
-    title: "Projects | Mayur - Frontend Developer",
-    description:
-      "Explore projects developed by Mayur, a frontend web developer specializing in React, Next.js, TypeScript, and modern web technologies.",
-  },
-  twitter: {
-    images: "https://i.ibb.co/C5QRJzQF/image.png",
-    title: "Projects | Mayur - Frontend Developer",
-    description:
-      "Explore projects developed by Mayur, a frontend web developer specializing in React, Next.js, TypeScript, and modern web technologies.",
-  },
   viewport: "width=device-width, initial-scale=1.0",
   themeColor: "#000000",
 };
@@ -74,7 +60,7 @@ const Projects = () => {
                     Projects Completed
                   </h3>
                 </div>
-                <p className="text-3xl font-bold text-purple-600">10+</p>
+                <p className="text-3xl font-bold text-purple-600">12+</p>
               </div>
 
               <div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
@@ -94,7 +80,7 @@ const Projects = () => {
                     Years Experience
                   </h3>
                 </div>
-                <p className="text-3xl font-bold text-purple-600">2+</p>
+                <p className="text-3xl font-bold text-purple-600">5+</p>
               </div>
             </div>
           </div>
@@ -103,110 +89,6 @@ const Projects = () => {
 
       {/* Projects Section */}
       <MyProjects />
-
-      {/* Professional Note Section */}
-      <section className="py-16">
-        <div className="bg-gradient-to-r from-purple-50 to-gray-50 rounded-2xl p-8 lg:p-12 border border-purple-100">
-          <div className="max-w-4xl mx-auto">
-            <div className="flex items-center gap-4 mb-6">
-              <div className="p-3 bg-purple-600 rounded-xl">
-                <Shield className="text-white" size={24} />
-              </div>
-              <h2 className="text-2xl lg:text-3xl font-bold text-gray-800">
-                A Note About My Portfolio
-              </h2>
-            </div>
-
-            <div className="space-y-4 text-gray-700 leading-relaxed">
-              <p className="text-lg">
-                While {`I've`} showcased some of my best work here, this
-                represents only a portion of my complete project portfolio. Many
-                of my most complex and innovative projects are not publicly
-                displayed due to:
-              </p>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
-                <div className="flex items-start gap-3">
-                  <Lock
-                    className="text-purple-600 mt-1 flex-shrink-0"
-                    size={20}
-                  />
-                  <div>
-                    <h3 className="font-semibold text-gray-800 mb-1">
-                      Client Confidentiality
-                    </h3>
-                    <p className="text-sm text-gray-600">
-                      Some projects involve sensitive business logic,
-                      proprietary algorithms, or confidential client data that
-                      cannot be publicly shared.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <Shield
-                    className="text-purple-600 mt-1 flex-shrink-0"
-                    size={20}
-                  />
-                  <div>
-                    <h3 className="font-semibold text-gray-800 mb-1">
-                      Security Requirements
-                    </h3>
-                    <p className="text-sm text-gray-600">
-                      Enterprise-level applications often have strict security
-                      protocols that prevent public demonstration of their full
-                      capabilities.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <Code
-                    className="text-purple-600 mt-1 flex-shrink-0"
-                    size={20}
-                  />
-                  <div>
-                    <h3 className="font-semibold text-gray-800 mb-1">
-                      Complex Architecture
-                    </h3>
-                    <p className="text-sm text-gray-600">
-                      Some of my most sophisticated work involves intricate
-                      system architectures that are difficult to showcase in a
-                      portfolio format.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <Zap
-                    className="text-purple-600 mt-1 flex-shrink-0"
-                    size={20}
-                  />
-                  <div>
-                    <h3 className="font-semibold text-gray-800 mb-1">
-                      Ongoing Development
-                    </h3>
-                    <p className="text-sm text-gray-600">
-                      Several high-impact projects are currently in active
-                      development or under NDA restrictions.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="mt-8 p-4 bg-white rounded-lg border-l-4 border-purple-600">
-                <p className="text-gray-800 font-medium">
-                  💡 <strong>Interested in seeing more?</strong> {`I'd`} be
-                  happy to discuss specific examples of my work during our
-                  conversation, including case studies and technical details
-                  that demonstrate my expertise in handling complex,
-                  enterprise-level applications.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
     </main>
   );
 };

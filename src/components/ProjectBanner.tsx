@@ -12,7 +12,7 @@ const ProjectBanner = () => {
 
   return (
     <section className="py-20 bg-gradient-to-br from-purple-50 via-white to-gray-50">
-      <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-28">
+      <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-12">
         {/* Header Section */}
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-6xl font-bold text-gray-800 mb-6">

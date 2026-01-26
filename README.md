@@ -1,4 +1,4 @@
-# Mayur Nakum - Frontend Developer Portfolio
+# Harshil Shah - Frontend Developer Portfolio
 
 A modern, responsive portfolio website built with Next.js, TypeScript, and Tailwind CSS. This project showcases my skills, projects, and experience as a frontend developer.
 
@@ -18,7 +18,7 @@ A modern, responsive portfolio website built with Next.js, TypeScript, and Tailw
 ## 📁 Project Structure
 
 ```
-mayur_portfolio/
+portfolio/
 ├── src/
 │   ├── app/
 │   │   ├── layout.tsx          # Global layout wrapper
@@ -40,7 +40,6 @@ mayur_portfolio/
 │   │   ├── ScrollingUpButton.tsx # Scroll navigation buttons
 │   │   ├── MyProjects.tsx      # Projects grid component
 │   │   ├── Experience.tsx      # Experience section
-│   │   ├── MyStory.tsx         # Personal story section
 │   │   ├── Skils.tsx           # Skills showcase
 │   │   ├── ProjectBanner.tsx   # Project banner component
 │   │   └── Myplace.tsx         # Location/mission component
@@ -53,7 +52,7 @@ mayur_portfolio/
 │   │   ├── meta/               # Meta images for social sharing
 │   │   └── projects/           # Project preview images
 │   ├── icon/                   # SVG icons
-│   ├── MayurResume.pdf         # Downloadable resume
+│   ├── HarshilShahResume.pdf         # Downloadable resume
 │   └── profile.jpg             # Profile image
 ├── package.json
 ├── tailwind.config.ts
@@ -92,7 +91,7 @@ mayur_portfolio/
 #### About Page (`about/page.tsx`)
 - **Mission Statement:** Personal values and goals
 - **About Cards:** Four key characteristics (Passionate, Goal-Oriented, User-Focused, Quality Driven)
-- **Sections:** Myplace, MyStory, Experience
+- **Sections:** Myplace, Experience
 
 #### Projects Page (`projects/page.tsx`)
 - **Header Section:** Project statistics and introduction
@@ -164,8 +163,7 @@ mayur_portfolio/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/mayur_portfolio.git
-   cd mayur_portfolio
+   git clone https://github.com/shahharshil123/Personal-Portfolio
    ```
 
 2. **Install dependencies**
@@ -207,7 +205,7 @@ Edit `src/data/projectData.ts`:
 
 ### Updating Personal Information
 - **Profile Image:** Replace `public/profile.jpg`
-- **Resume:** Replace `public/MayurResume.pdf`
+- **Resume:** Replace `public/HarshilShahResume.pdf`
 - **Contact Info:** Update in `src/app/contact/page.tsx`
 - **Social Links:** Edit `src/components/SocialsMenu.tsx`
 
@@ -278,11 +276,10 @@ NEXT_PUBLIC_SITE_URL=http://localhost:3000
 This project is open source and available under the [MIT License](LICENSE).
 
 ## 📞 Contact
-- **Email:** mayurnakum07@gmail.com
-- **LinkedIn:** [Mayur Nakum](https://linkedin.com/in/mayur-nakum-178777250)
-- **GitHub:** [mayurnakum07](https://github.com/mayurnakum07)
-- **Instagram:** [@mr_mayur_nakum](https://instagram.com/mr_mayur_nakum)
+- **Email:** harshil98shah@gmail.com
+- **LinkedIn:** [Harshil Shah](https://linkedin.com/in/harshil-98-shah)
+- **GitHub:** [shahharshil123](https://github.com/shahharshil123)
 
 ---
 
-**Made with 💜 by Mayur Nakum**
+**Made with 💜 by Harshil Shah**

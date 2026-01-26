@@ -1,37 +1,21 @@
 import Experience from "@/components/Experience";
 import Myplace from "@/components/Myplace";
-import MyStory from "@/components/MyStory";
 import { Metadata } from "next";
 import { User, Target, Heart, Award } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About | Mayur - Frontend Developer",
+  title: "About | Harshil Shah - Frontend Developer",
   description:
-    "Learn more about Mayur, a frontend web developer specializing in React, Next.js, TypeScript, and modern web technologies.",
+    "Learn more about Harshil, a frontend web developer specializing in Angular, TypeScript, and modern web technologies.",
   keywords: [
-    "About Mayur",
+    "About Harshil Shah",
     "Frontend Developer",
-    "React Developer",
-    "Next.js Developer",
-    "Web Development Journey",
-    "JavaScript Developer",
+    "Angular Developer",
     "UI/UX Developer",
     "Software Engineer",
     "Modern Web Technologies",
   ],
   robots: "index, follow",
-  openGraph: {
-    images: "https://i.ibb.co/SwV3FCz9/image.png",
-    title: "About | Mayur - Frontend Developer",
-    description:
-      "Learn more about Mayur, a frontend web developer specializing in React, Next.js, TypeScript, and modern web technologies.",
-  },
-  twitter: {
-    images: "https://i.ibb.co/SwV3FCz9/image.png",
-    title: "About | Mayur - Frontend Developer",
-    description:
-      "Learn more about Mayur, a frontend web developer specializing in React, Next.js, TypeScript, and modern web technologies.",
-  },
   viewport: "width=device-width, initial-scale=1.0",
   themeColor: "#000000",
 };
@@ -124,30 +108,11 @@ const About = () => {
               </p>
             </div>
           </div>
-
-          {/* Mission Statement */}
-          <div className="bg-gradient-to-r from-purple-50 to-gray-50 rounded-2xl p-8 lg:p-12 border border-purple-100 animate-fade-in-up delay-700">
-            <div className="text-center">
-              <h2 className="text-2xl lg:text-3xl font-bold text-gray-800 mb-6">
-                My Mission
-              </h2>
-              <p className="text-gray-700 text-lg lg:text-xl leading-relaxed max-w-4xl mx-auto">
-                To create{" "}
-                <span className="text-purple-600 font-semibold">
-                  innovative, accessible, and impactful digital solutions
-                </span>{" "}
-                that not only meet client requirements but exceed expectations.
-                I believe in the power of technology to transform businesses and
-                enhance user experiences.
-              </p>
-            </div>
-          </div>
         </div>
       </section>
 
       {/* Rest of the sections */}
       <Myplace />
-      <MyStory />
       <Experience />
     </main>
   );

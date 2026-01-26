@@ -29,7 +29,7 @@ const Myplace = () => {
             <Marquee direction="right" speed={30}>
               <div className="flex gap-5 items-center">
                 <div className="bg-gray-800 text-white py-2 px-4 rounded-lg">
-                  JavaScript Proficiency
+                  Helping Team Mates
                 </div>
                 <Star className="text-purple-600" />
                 <div className="bg-gray-800 text-white py-2 px-4 rounded-lg">
@@ -37,7 +37,7 @@ const Myplace = () => {
                 </div>
                 <Star className="text-purple-600" />
                 <div className="bg-gray-800 text-white py-2 px-4 rounded-lg">
-                  Design Tools Mastery
+                  Figma
                 </div>
                 <Star className="text-purple-600" />
                 <span></span>
@@ -46,7 +46,7 @@ const Myplace = () => {
             <Marquee speed={30}>
               <div className="flex gap-5 items-center">
                 <div className="bg-gray-800 text-white py-2 px-4 rounded-lg">
-                  Keeping Abreast of Trends
+                  Azure
                 </div>
                 <Star className="text-purple-600" />
                 <div className="bg-gray-800 text-white py-2 px-4 rounded-lg">
@@ -68,7 +68,7 @@ const Myplace = () => {
           </h3>
           <div className="relative w-full h-64 sm:h-80 lg:h-[250px] overflow-hidden rounded-lg">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238133.18800900166!2d72.65748353239132!3d21.159120355102836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04e59411d1563%3A0xfe4558290938b042!2sSurat%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1733034398264!5m2!1sen!2sin"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58662.59955440464!2d72.46095248037426!3d23.228072831479686!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395c25e6c08bf663%3A0xff94e46a22aeb386!2sKalol%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1769412550407!5m2!1sen!2sin"
               className="absolute top-0 left-0 w-full h-full"
               loading="lazy"
               allowFullScreen
