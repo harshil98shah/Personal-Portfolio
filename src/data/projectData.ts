@@ -1,5 +1,5 @@
-import myDoor from "../../public/assets/projects/myDoor.png";
-import webGen from "../../public/assets/projects/webGen.png";
+import myDoor from "../../public/assets/projects/mydoor.png";
+import webGen from "../../public/assets/projects/webgen.png";
 import aaos from "../../public/assets/projects/aaos.png";
 
 export const projectData = [
