@@ -66,11 +66,11 @@ const Experience = () => {
                     </h3>
                     <div className="flex flex-wrap gap-2">
                       {[
-                        "Angular",
+                        "Angular(V16)",
                         "TypeScript",
                         "HTML5",
                         "CSS3",
-                        "Bootstrap",
+                        "Bootstrap(V5.1.3)",
                         "JavaScript",
                       ].map((tech, index) => (
                         <span
