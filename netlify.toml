@@ -1,0 +1,5 @@
+[build]
+  # pnpm is not on the PATH in every Netlify build environment, so run it through
+  # Corepack, which ships with Node.
+  command = "corepack pnpm@10.30.3 install --frozen-lockfile --prod=false && corepack pnpm@10.30.3 run build"
+  publish = ".next"
