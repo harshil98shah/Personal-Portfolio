@@ -1,7 +1,7 @@
-import Experience from "@/components/Experience";
-import Myplace from "@/components/Myplace";
-import { Metadata } from "next";
-import { User, Target, Heart, Award } from "lucide-react";
+import Experience from "@/components/sections/Experience";
+import Myplace from "@/components/sections/Myplace";
+import { Metadata, Viewport } from "next";
+import { BadgeCheck, GraduationCap, Heart, Languages, Target, UserRound, WandSparkles } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "About | Harshil Shah - Frontend Developer",
@@ -16,102 +16,100 @@ export const metadata: Metadata = {
     "Modern Web Technologies",
   ],
   robots: "index, follow",
-  viewport: "width=device-width, initial-scale=1.0",
+  alternates: { canonical: "/about" },
+  openGraph: {
+    type: "profile",
+    url: "/about",
+    title: "About | Harshil Shah",
+    description: "Senior Frontend Developer experience, education, certifications, technical skills, and AI-assisted delivery workflow.",
+    images: [{ url: "/profile.jpg", alt: "Harshil Shah" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About | Harshil Shah",
+    description: "Experience, education, skills, and AI-assisted delivery workflow.",
+    images: ["/profile.jpg"],
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
   themeColor: "#000000",
 };
 
 const About = () => {
   return (
-    <main className="flex-none h-auto px-4 md:px-8 lg:px-28 relative w-[100%] m-auto">
-      {/* Hero Section with Enhanced Design */}
-      <section className="py-20 relative overflow-hidden">
-        {/* Background Decorative Elements */}
-        <div className="absolute top-10 right-10 w-32 h-32 bg-purple-100 rounded-full opacity-20 animate-pulse"></div>
-        <div className="absolute bottom-20 left-10 w-24 h-24 bg-purple-200 rounded-full opacity-30 animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/4 w-16 h-16 bg-purple-300 rounded-full opacity-20 animate-pulse delay-500"></div>
-
-        <div className="relative z-10">
-          {/* Section Header */}
-          <div className="text-center mb-16">
-            <h1 className="text-4xl lg:text-8xl md:text-6xl font-bold text-gray-800 mb-6 animate-fade-in-up">
-              About me<span className="text-purple-600">.</span>
-            </h1>
-            <p className="text-xl lg:text-2xl text-gray-700 leading-relaxed max-w-4xl mx-auto animate-fade-in-up delay-200 border-l-4 lg:border-l-8 border-purple-600 pl-6 lg:pl-8">
-              Developing beautiful and functional websites is what I love doing,
-              and{" "}
-              <span className="text-purple-600 font-semibold">
-                {`that's`} why I give my all
-              </span>{" "}
-              in every new challenge.
-            </p>
-          </div>
-
-          {/* About Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 mb-16">
-            <div className="bg-white rounded-2xl shadow-lg border border-gray-100 p-6 lg:p-8 hover:shadow-xl transition-all duration-500 transform hover:-translate-y-2 animate-fade-in-up delay-300">
-              <div className="flex items-center gap-4 mb-4">
-                <div className="p-3 bg-purple-100 rounded-lg">
-                  <User className="w-8 h-8 text-purple-600" />
-                </div>
-                <h3 className="text-xl font-bold text-gray-800">
-                  Passionate Developer
-                </h3>
-              </div>
-              <p className="text-gray-600 leading-relaxed">
-                {`I'm`} deeply passionate about creating exceptional user
-                experiences and bringing innovative ideas to life through code.
-              </p>
-            </div>
-
-            <div className="bg-white rounded-2xl shadow-lg border border-gray-100 p-6 lg:p-8 hover:shadow-xl transition-all duration-500 transform hover:-translate-y-2 animate-fade-in-up delay-400">
-              <div className="flex items-center gap-4 mb-4">
-                <div className="p-3 bg-blue-100 rounded-lg">
-                  <Target className="w-8 h-8 text-blue-600" />
-                </div>
-                <h3 className="text-xl font-bold text-gray-800">
-                  Goal-Oriented
-                </h3>
-              </div>
-              <p className="text-gray-600 leading-relaxed">
-                Every project has a clear objective, and I ensure we achieve it
-                through focused development and strategic planning.
-              </p>
-            </div>
-
-            <div className="bg-white rounded-2xl shadow-lg border border-gray-100 p-6 lg:p-8 hover:shadow-xl transition-all duration-500 transform hover:-translate-y-2 animate-fade-in-up delay-500">
-              <div className="flex items-center gap-4 mb-4">
-                <div className="p-3 bg-green-100 rounded-lg">
-                  <Heart className="w-8 h-8 text-green-600" />
-                </div>
-                <h3 className="text-xl font-bold text-gray-800">
-                  User-Focused
-                </h3>
-              </div>
-              <p className="text-gray-600 leading-relaxed">
-                I prioritize user experience in every decision, ensuring the end
-                product is both beautiful and functional.
-              </p>
-            </div>
-
-            <div className="bg-white rounded-2xl shadow-lg border border-gray-100 p-6 lg:p-8 hover:shadow-xl transition-all duration-500 transform hover:-translate-y-2 animate-fade-in-up delay-600">
-              <div className="flex items-center gap-4 mb-4">
-                <div className="p-3 bg-orange-100 rounded-lg">
-                  <Award className="w-8 h-8 text-orange-600" />
-                </div>
-                <h3 className="text-xl font-bold text-gray-800">
-                  Quality Driven
-                </h3>
-              </div>
-              <p className="text-gray-600 leading-relaxed">
-                I maintain high standards in code quality, performance, and
-                design to deliver exceptional results.
-              </p>
-            </div>
-          </div>
+    <main className="container-shell pb-4 pt-32">
+      <header className="grid gap-10 border-b border-[#e7e9ee] pb-16 lg:grid-cols-[1fr_0.75fr] lg:items-end">
+        <div>
+          <p className="eyebrow">About</p>
+          <h1 className="display-title mt-6 text-[clamp(4.5rem,10vw,9rem)] font-black">Human.<span className="block text-[#7055d9]">Driven.</span></h1>
         </div>
+        <p className="text-lg leading-8 text-[#667085]">
+          I am a Senior Frontend Developer who turns complex product requirements into clear, accessible, and maintainable frontend experiences. I regularly use AI tools in my daily workflow, including Claude, GitHub Copilot, and ChatGPT, and I create project agents and reusable skills to accelerate analysis, implementation, testing, and delivery.
+        </p>
+      </header>
+      <section className="grid gap-px border-b border-[#e7e9ee] bg-[#e7e9ee] md:grid-cols-2 lg:grid-cols-4">
+        {[
+          [UserRound, "Purpose", "I build with a clear understanding of the user and the product outcome."],
+          [Target, "Focus", "Every implementation decision supports a concrete and measurable goal."],
+          [Heart, "Empathy", "I prioritize usability, accessibility, and respectful collaboration."],
+          [WandSparkles, "Craft", "I care about detail across code quality, performance, and visual polish."],
+        ].map(([Icon, title, copy]) => {
+          const CardIcon = Icon as typeof UserRound;
+          return (
+            <article key={title as string} className="bg-[var(--paper)] p-7">
+              <CardIcon className="text-[#7055d9]" size={24} />
+              <h2 className="mt-8 text-xl font-black">{title as string}</h2>
+              <p className="mt-3 text-sm leading-6 text-[#667085]">{copy as string}</p>
+            </article>
+          );
+        })}
       </section>
-
-      {/* Rest of the sections */}
+      <section className="grid gap-8 border-b border-[#e7e9ee] py-16 md:grid-cols-[0.7fr_1fr] md:items-center">
+        <div>
+          <p className="eyebrow">AI-assisted delivery</p>
+          <h2 className="display-title mt-5 text-4xl font-black md:text-6xl">Smarter workflows.</h2>
+        </div>
+        <p className="max-w-2xl text-base leading-8 text-[#667085]">
+          I use Claude, GitHub Copilot, ChatGPT, and project-specific agents and skills to improve engineering productivity. These workflows help with code exploration, implementation planning, component development, security review, debugging, testing, and documentation.
+        </p>
+      </section>
+      <section className="grid gap-8 border-b border-[#e7e9ee] py-24 md:grid-cols-3">
+        <article>
+          <GraduationCap className="text-[#7055d9]" size={24} />
+          <p className="eyebrow mt-6">Education</p>
+          <div className="mt-5 space-y-5">
+            <div>
+              <h2 className="font-black">Master&apos;s in Computer Science</h2>
+              <p className="mt-1 text-sm leading-6 text-[#667085]">Gujarat Law Society (GLS), Ahmedabad<br />Jul 2018 — May 2020</p>
+            </div>
+            <div>
+              <h2 className="font-black">Bachelor&apos;s in Computer Science</h2>
+              <p className="mt-1 text-sm leading-6 text-[#667085]">Ganpat University, Mehsana<br />Apr 2015 — Jul 2018</p>
+            </div>
+          </div>
+        </article>
+        <article>
+          <BadgeCheck className="text-[#7055d9]" size={24} />
+          <p className="eyebrow mt-6">Certifications</p>
+          <ul className="mt-5 space-y-3 text-sm leading-6 text-[#667085]">
+            <li>JavaScript — The Complete Guide (Beginner to Advanced), 2022</li>
+            <li>Angular — The Complete Guide (2024 Edition)</li>
+            <li>EvoHack 2026 — Evoke Technology Hackathon participant</li>
+          </ul>
+        </article>
+        <article>
+          <Languages className="text-[#7055d9]" size={24} />
+          <p className="eyebrow mt-6">Languages</p>
+          <ul className="mt-5 space-y-3 text-sm font-semibold text-[#667085]">
+            <li>English</li>
+            <li>Hindi</li>
+            <li>Gujarati</li>
+          </ul>
+        </article>
+      </section>
       <Myplace />
       <Experience />
     </main>

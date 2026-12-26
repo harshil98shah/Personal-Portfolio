@@ -2,10 +2,10 @@ import { Download } from "lucide-react";
 import Image from "next/image";
 import profileImg from "../../public/profile.jpg";
 import Link from "next/link";
-import Skils from "@/components/Skils";
-import Experience from "@/components/Experience";
-import ProjectBanner from "@/components/ProjectBanner";
-import { Metadata } from "next";
+import Skils from "@/components/sections/Skils";
+import Experience from "@/components/sections/Experience";
+import ProjectBanner from "@/components/sections/ProjectBanner";
+import { Metadata, Viewport } from "next";
 
 export const metadata: Metadata = {
   title: "Harshil | Frontend Angular Developer Portfolio",
@@ -18,121 +18,70 @@ export const metadata: Metadata = {
     "Responsive Web Design",
   ],
   robots: "index, follow",
-  viewport: "width=device-width, initial-scale=1.0",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "/",
+    title: "Harshil Shah | Senior Frontend Developer",
+    description: "Portfolio of Senior Frontend Developer Harshil Shah, specializing in Angular, TypeScript, React, responsive design, and enterprise applications.",
+    images: [{ url: "/profile.jpg", width: 1200, height: 630, alt: "Harshil Shah" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Harshil Shah | Senior Frontend Developer",
+    description: "Angular, TypeScript, React, enterprise applications, and frontend engineering.",
+    images: ["/profile.jpg"],
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
   themeColor: "#000000",
 };
 
 const Home = () => {
   return (
-    <main className="flex-none h-auto px-4 md:px-8 lg:px-28 relative w-[100%] m-auto">
-      {/* Hero Section with Enhanced Design */}
-      <section className="py-28 relative overflow-hidden">
-        {/* Background Decorative Elements */}
-        <div className="absolute top-20 right-20 w-32 h-32 bg-purple-100 rounded-full opacity-20 animate-pulse"></div>
-        <div className="absolute bottom-20 left-10 w-24 h-24 bg-purple-200 rounded-full opacity-30 animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-16 h-16 bg-purple-300 rounded-full opacity-20 animate-pulse delay-500"></div>
-
-        {/* Main Content */}
-        <div className="relative z-10">
-          <div className="flex flex-col-reverse lg:flex-row items-center justify-between gap-12 lg:gap-16">
-            {/* Text Section with Enhanced Typography */}
-            <div className="text-center lg:text-left lg:w-1/2 space-y-8">
-              {/* Greeting with Animation */}
-              <div className="space-y-4">
-                <p className="text-2xl lg:text-3xl text-gray-800 font-medium animate-fade-in-up">
-                  Hey, {"I'm"} Harshil{" "}
-                </p>
-
-                {/* Main Heading with Gradient */}
-                <h1 className="text-4xl lg:text-7xl md:text-6xl font-bold leading-tight">
-                  <span className="bg-gradient-to-r from-purple-600 to-purple-800 bg-clip-text text-transparent animate-fade-in-up delay-200">
-                    Front
-                  </span>
-                  <span className="text-gray-800 animate-fade-in-up delay-300">
-                    end
-                  </span>
-                  <br />
-                  <span className="text-gray-800 animate-fade-in-up delay-400">
-                    Developer
-                  </span>
-                </h1>
-              </div>
-
-              {/* Enhanced Description */}
-              <div className="space-y-6">
-                <p className="text-gray-700 text-lg lg:text-xl xl:text-2xl leading-relaxed max-w-2xl animate-fade-in-up delay-500">
-                  I&apos;m a passionate frontend developer based in India,
-                  specializing in creating{" "}
-                  <span className="text-purple-600 font-semibold">
-                    beautiful, responsive, and user-centric
-                  </span>{" "}
-                  web applications that deliver exceptional user
-                  experiences.
-                </p>
-
-                {/* Key Highlights */}
-                <div className="flex flex-wrap gap-4 justify-center lg:justify-start animate-fade-in-up delay-600">
-                  <span className="bg-purple-50 text-purple-700 px-4 py-2 rounded-full text-sm font-medium border border-purple-200">
-                    Angular & TypeScript
-                  </span>
-                  <span className="bg-purple-50 text-purple-700 px-4 py-2 rounded-full text-sm font-medium border border-purple-200">
-                    Responsive Design
-                  </span>
-                  <span className="bg-purple-50 text-purple-700 px-4 py-2 rounded-full text-sm font-medium border border-purple-200">
-                    UI/UX Focused
-                  </span>
-                </div>
-              </div>
-
-              {/* Enhanced Button Section */}
-              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start space-y-4 sm:space-y-0 sm:space-x-6 animate-fade-in-up delay-700">
-                <Link
-                  href="/contact"
-                  className="group px-8 py-4 bg-purple-600 text-white rounded-xl hover:bg-purple-700 font-semibold transition-all duration-300 transform  hover:shadow-lg flex items-center gap-2"
-                >
-                  Get In Touch
-                  <span className="group-hover:translate-x-1 transition-transform duration-200">
-                    →
-                  </span>
-                </Link>
-
-                <Link
-                  href="https://harshil-98-shah.netlify.app/harshilShahResume.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group px-8 py-4 bg-transparent border-2 border-gray-300 text-gray-700 rounded-xl hover:border-purple-600 hover:text-purple-600 font-semibold transition-all duration-300 transform  flex items-center gap-2"
-                >
-                  <Download size={20} />
-                  Download CV
-                </Link>
-              </div>
-            </div>
-
-            {/* Enhanced Image Section */}
-            <div className="relative flex items-center justify-center w-72 md:w-80 lg:w-96 h-72 md:h-80 lg:h-96 animate-fade-in-up delay-300">
-              {/* Main Image Container */}
-              <div className="relative w-full h-full rounded-full border-4 border-purple-300 shadow-xl overflow-hidden">
-                <Image
-                  src={profileImg}
-                  alt="Harshil Shah - Frontend Developer"
-                  className="object-cover w-full h-full transform hover:scale-110 transition-transform duration-500"
-                  priority
-                  sizes="(max-width: 768px) 288px, (max-width: 1024px) 320px, 384px"
-                />
-
-                {/* Floating Elements */}
-                <div className="absolute -top-2 -right-2 w-8 h-8 bg-purple-600 rounded-full animate-bounce delay-1000"></div>
-                <div className="absolute -bottom-2 -left-2 w-6 h-6 bg-purple-400 rounded-full animate-bounce delay-1500"></div>
-              </div>
-            </div>
+    <main>
+      <section className="container-shell grid min-h-[720px] items-center gap-12 pb-16 pt-32 lg:grid-cols-[1.15fr_0.85fr]">
+        <div>
+          <p className="eyebrow">Senior frontend engineer · Hyderabad</p>
+          <h1 className="display-title mt-7 max-w-4xl text-[clamp(4rem,9vw,8.5rem)] font-black">
+            Building
+            <span className="block text-[#7055d9]">digital clarity.</span>
+          </h1>
+          <p className="mt-8 max-w-xl text-lg leading-8 text-[#667085] md:text-xl">
+            I&apos;m Harshil, a senior frontend developer crafting scalable Angular applications with thoughtful interfaces and measurable performance.
+          </p>
+          <div className="mt-9 flex flex-wrap gap-3">
+            <Link href="/projects" className="rounded-full bg-[#111827] px-6 py-4 text-sm font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#7055d9]">
+              Explore my work
+            </Link>
+            <Link href="/harshilShahResume.pdf" target="_blank" className="inline-flex items-center gap-2 rounded-full border border-[#d9dde6] bg-white px-6 py-4 text-sm font-bold text-[#344054] transition hover:border-[#7055d9] hover:text-[#7055d9]">
+              <Download size={17} />
+              Download résumé
+            </Link>
+          </div>
+        </div>
+        <div className="relative mx-auto w-full max-w-[430px]">
+          <div className="absolute -inset-5 rounded-[3rem] border border-[#7055d9]/10" />
+          <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] bg-[#ebe9df]">
+            <Image src={profileImg} alt="Harshil Shah" fill priority sizes="(max-width: 1024px) 430px, 34vw" className="object-cover" />
+          </div>
+          <div className="surface-line absolute -bottom-5 left-5 right-5 grid grid-cols-3 rounded-2xl p-4 text-center shadow-xl">
+            <div><strong className="block text-xl">6+</strong><span className="text-xs text-[#667085]">Years</span></div>
+            <div className="border-x border-[#e7e9ee]"><strong className="block text-xl">12+</strong><span className="text-xs text-[#667085]">Projects</span></div>
+            <div><strong className="block text-xl">Angular</strong><span className="text-xs text-[#667085]">Core stack</span></div>
           </div>
         </div>
       </section>
 
-      {/* Rest of the sections */}
+      <div className="container-shell border-t border-[#e7e9ee]" />
+      <section className="container-shell py-24">
       <Experience />
       <ProjectBanner />
       <Skils />
+      </section>
     </main>
   );
 };

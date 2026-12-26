@@ -1,6 +1,5 @@
-import MyProjects from "@/components/MyProjects";
-import { Metadata } from "next";
-import { Code, Sparkles, Zap } from "lucide-react";
+import MyProjects from "@/components/sections/MyProjects";
+import { Metadata, Viewport } from "next";
 
 export const metadata: Metadata = {
   title: "Projects | Harshil Shah - Frontend Developer",
@@ -16,79 +15,55 @@ export const metadata: Metadata = {
     "Responsive Websites",
   ],
   robots: "index, follow",
-  viewport: "width=device-width, initial-scale=1.0",
+  alternates: { canonical: "/projects" },
+  openGraph: {
+    type: "website",
+    url: "/projects",
+    title: "Projects | Harshil Shah",
+    description: "Explore Harshil Shah's frontend projects including EZDoor, MyDoor 3.0, WebGen 3.0, AAOS, and HDDC Refresh.",
+    images: [{ url: "/assets/projects/ezdoor.png", alt: "EZDoor project preview" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Projects | Harshil Shah",
+    description: "Selected Angular, TypeScript, and responsive frontend projects.",
+    images: ["/assets/projects/ezdoor.png"],
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
   themeColor: "#000000",
 };
 
 const Projects = () => {
   return (
-    <main className="flex-none h-auto px-4 md:px-8 lg:px-28 relative w-[100%] m-auto">
-      {/* Enhanced Header Section */}
-      <section className="py-20 relative overflow-hidden">
-        {/* Background Decorative Elements */}
-        <div className="absolute top-10 right-10 w-32 h-32 bg-purple-100 rounded-full opacity-20 animate-pulse"></div>
-        <div className="absolute bottom-20 left-10 w-20 h-20 bg-purple-200 rounded-full opacity-30 animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/4 w-16 h-16 bg-purple-300 rounded-full opacity-20 animate-pulse delay-500"></div>
-
-        {/* Main Content */}
-        <div className="relative z-10">
-          {/* Icon and Title Row */}
-          <div className="flex items-center gap-4 mb-6">
-            <div className="p-3 bg-purple-600 rounded-xl">
-              <Code className="text-white" size={32} />
-            </div>
-            <div>
-              <h1 className="text-2xl lg:text-6xl md:text-4xl font-bold text-gray-800">
-                My <span className="text-purple-600">Best</span> Creations
-              </h1>
-            </div>
-          </div>
-
-          {/* Enhanced Description */}
-          <div className="max-w-4xl">
-            <p className="text-gray-800 text-xl lg:text-2xl px-2 border-l-4 lg:border-l-8 border-purple-600 mb-8">
-              Designing and Developing Robust and Stylish Web Applications for a
-              Decade and Counting
-            </p>
-
-            {/* Stats Row */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
-              <div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
-                <div className="flex items-center gap-3 mb-3">
-                  <Sparkles className="text-purple-600" size={24} />
-                  <h3 className="text-lg font-semibold text-gray-800">
-                    Projects Completed
-                  </h3>
-                </div>
-                <p className="text-3xl font-bold text-purple-600">12+</p>
-              </div>
-
-              <div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
-                <div className="flex items-center gap-3 mb-3">
-                  <Zap className="text-purple-600" size={24} />
-                  <h3 className="text-lg font-semibold text-gray-800">
-                    Technologies
-                  </h3>
-                </div>
-                <p className="text-3xl font-bold text-purple-600">8+</p>
-              </div>
-
-              <div className="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
-                <div className="flex items-center gap-3 mb-3">
-                  <Code className="text-purple-600" size={24} />
-                  <h3 className="text-lg font-semibold text-gray-800">
-                    Years Experience
-                  </h3>
-                </div>
-                <p className="text-3xl font-bold text-purple-600">5+</p>
-              </div>
-            </div>
-          </div>
+    <main className="container-shell pb-4 pt-32">
+      <header className="grid gap-8 border-b border-[#e7e9ee] pb-16 lg:grid-cols-[1fr_420px] lg:items-end">
+        <div>
+          <p className="eyebrow">Portfolio</p>
+          <h1 className="display-title mt-6 text-[clamp(4.5rem,10vw,9rem)] font-black">Projects<span className="text-[#7055d9]">.</span></h1>
         </div>
-      </section>
-
-      {/* Projects Section */}
-      <MyProjects />
+        <p className="text-lg leading-8 text-[#667085]">
+          A selection of scalable web applications spanning door visualization, commercial purchasing, and responsive digital experiences.
+        </p>
+      </header>
+      <div className="grid grid-cols-3 border-b border-[#e7e9ee] py-7">
+        {[
+          ["12+", "Projects"],
+          ["8+", "Technologies"],
+          ["6+", "Years"],
+        ].map(([value, label], index) => (
+          <div key={label} className={index > 0 ? "border-l border-[#e7e9ee] pl-6" : ""}>
+            <strong className="block text-3xl font-black text-[#7055d9] md:text-5xl">{value}</strong>
+            <span className="mt-1 block text-xs font-bold uppercase tracking-widest text-[#98a2b3]">{label}</span>
+          </div>
+        ))}
+      </div>
+      <div className="pt-14">
+        <MyProjects />
+      </div>
     </main>
   );
 };

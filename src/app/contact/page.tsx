@@ -3,7 +3,7 @@ import profileImg from "../../../public/profile.jpg";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
-import { Metadata } from "next";
+import { Metadata, Viewport } from "next";
 
 export const metadata: Metadata = {
   title: "Contact | Harshil Shah - Frontend Developer",
@@ -15,128 +15,63 @@ export const metadata: Metadata = {
     "Work with Harshil Shah",
   ],
   robots: "index, follow",
-  viewport: "width=device-width, initial-scale=1.0",
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    type: "website",
+    url: "/contact",
+    title: "Contact | Harshil Shah",
+    description: "Contact Senior Frontend Developer Harshil Shah for frontend roles and web development projects.",
+    images: [{ url: "/profile.jpg", alt: "Harshil Shah" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "Contact | Harshil Shah",
+    description: "Get in touch with Harshil Shah for frontend development opportunities.",
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
   themeColor: "#000000",
 };
 
 const Contact = () => {
   return (
-    <main className="flex-none h-auto px-4 md:px-8 lg:px-28 relative w-[100%] m-auto">
-      {/* Hero Section with Enhanced Design */}
-      <section className="py-28 relative overflow-hidden">
-        {/* Background Decorative Elements */}
-        <div className="absolute top-20 right-20 w-32 h-32 bg-purple-100 rounded-full opacity-20 animate-pulse"></div>
-        <div className="absolute bottom-20 left-10 w-24 h-24 bg-purple-200 rounded-full opacity-30 animate-pulse delay-1000"></div>
-        <div className="absolute top-1/2 left-1/3 w-16 h-16 bg-purple-300 rounded-full opacity-20 animate-pulse delay-500"></div>
-
-        {/* Main Content */}
-        <div className="relative z-10">
-          <div className="flex flex-col-reverse lg:flex-row items-center justify-between gap-12 lg:gap-16">
-            {/* Text Section with Enhanced Typography */}
-            <div className="text-center lg:text-left lg:w-1/2 space-y-8">
-              {/* Header with Animation */}
-              <div className="space-y-4">
-                <h1 className="text-4xl lg:text-7xl md:text-6xl font-bold leading-tight animate-fade-in-up">
-                  <span className="bg-gradient-to-r from-purple-600 to-purple-800 bg-clip-text text-transparent animate-fade-in-up delay-200">
-                    Get In
-                  </span>
-                  <span className="text-gray-800 animate-fade-in-up delay-300">
-                    Touch
-                  </span>
-                  <span className="text-purple-600 animate-fade-in-up delay-400">
-                    .
-                  </span>
-                </h1>
-              </div>
-
-              {/* Enhanced Description */}
-              <div className="space-y-6">
-                <p className="text-gray-700 text-lg lg:text-xl xl:text-2xl leading-relaxed max-w-2xl animate-fade-in-up delay-500">
-                  Ready to bring your ideas to life? {`Let's`} collaborate on
-                  your next project.
-                  {`I'm`} here to help you create{" "}
-                  <span className="text-purple-600 font-semibold">
-                    amazing digital experiences
-                  </span>{" "}
-                  that your users will love.
-                </p>
-
-                {/* Contact Highlights */}
-                <div className="flex flex-wrap gap-4 justify-center lg:justify-start animate-fade-in-up delay-600">
-                  <span className="bg-purple-50 text-purple-700 px-4 py-2 rounded-full text-sm font-medium border border-purple-200">
-                    Quick Response
-                  </span>
-                </div>
-              </div>
-
-              {/* Contact Information */}
-              <div className="space-y-4 animate-fade-in-up delay-700">
-                {/* Email */}
-                <Link
-                  href="mailto:harshil98shah@gmail.com"
-                  className="group flex items-center gap-4 p-4 bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300 hover:border-purple-200"
-                >
-                  <div className="p-3 bg-purple-100 rounded-lg group-hover:bg-purple-200 transition-colors duration-200">
-                    <Mail className="w-6 h-6 text-purple-600" />
-                  </div>
-                  <div className="text-left">
-                    <p className="text-sm text-gray-500 font-medium">Email</p>
-                    <p className="text-gray-800 font-semibold">
-                      harshil98shah@gmail.com
-                    </p>
-                  </div>
-                </Link>
-
-                <Link
-                  href="tel:+919586095789"
-                  className="group flex items-center gap-4 p-4 bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300 hover:border-purple-200"
-                >
-                  <div className="p-3 bg-purple-100 rounded-lg group-hover:bg-purple-200 transition-colors duration-200">
-                    <Phone className="w-6 h-6 text-purple-600" />
-                  </div>
-                  <div className="text-left">
-                    <p className="text-sm text-gray-500 font-medium">Phone</p>
-                    <p className="text-gray-800 font-semibold">
-                      +91 95860 95789
-                    </p>
-                  </div>
-                </Link>
-
-                {/* Location */}
-                <div className="flex items-center gap-4 p-4 bg-white rounded-xl shadow-sm border border-gray-100">
-                  <div className="p-3 bg-purple-100 rounded-lg">
-                    <MapPin className="w-6 h-6 text-purple-600" />
-                  </div>
-                  <div className="text-left">
-                    <p className="text-sm text-gray-500 font-medium">
-                      Location
-                    </p>
-                    <p className="text-gray-800 font-semibold">Hyderabad, India</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Enhanced Image Section */}
-            <div className="relative flex items-center justify-center w-72 md:w-80 lg:w-96 h-72 md:h-80 lg:h-96 animate-fade-in-up delay-300">
-              {/* Main Image Container */}
-              <div className="relative w-full h-full rounded-full border-4 border-purple-300 shadow-xl overflow-hidden">
-                <Image
-                  src={profileImg}
-                  alt="Harshil Shah - Frontend Developer"
-                  className="object-cover w-full h-full transform hover:scale-110 transition-transform duration-500"
-                  priority
-                  sizes="(max-width: 768px) 288px, (max-width: 1024px) 320px, 384px"
-                />
-
-                {/* Floating Elements */}
-                <div className="absolute -top-2 -right-2 w-8 h-8 bg-purple-600 rounded-full animate-bounce delay-1000"></div>
-                <div className="absolute -bottom-2 -left-2 w-6 h-6 bg-purple-400 rounded-full animate-bounce delay-1500"></div>
-              </div>
-            </div>
+    <main className="container-shell grid min-h-[760px] items-center gap-12 pb-16 pt-32 lg:grid-cols-[1fr_420px]">
+      <section>
+        <p className="eyebrow">Contact</p>
+        <h1 className="display-title mt-6 text-[clamp(4.5rem,9vw,8.5rem)] font-black">Let&apos;s<span className="block text-[#7055d9]">connect.</span></h1>
+        <p className="mt-7 max-w-xl text-lg leading-8 text-[#667085]">
+          Available for frontend roles, product collaborations, and interface development engagements.
+        </p>
+        <div className="mt-10 grid max-w-2xl gap-px border border-[#e7e9ee] bg-[#e7e9ee] sm:grid-cols-2">
+          <Link href="mailto:harshil98shah@gmail.com" className="group bg-white p-6">
+            <Mail className="text-[#7055d9]" size={22} />
+            <p className="mt-5 text-xs font-bold uppercase tracking-widest text-[#98a2b3]">Email</p>
+            <p className="mt-2 break-all text-sm font-black group-hover:text-[#7055d9]">harshil98shah@gmail.com</p>
+          </Link>
+          <Link href="tel:+919586095789" className="group bg-white p-6">
+            <Phone className="text-[#7055d9]" size={22} />
+            <p className="mt-5 text-xs font-bold uppercase tracking-widest text-[#98a2b3]">Phone</p>
+            <p className="mt-2 text-sm font-black group-hover:text-[#7055d9]">+91 95860 95789</p>
+          </Link>
+          <div className="bg-white p-6 sm:col-span-2">
+            <MapPin className="text-[#7055d9]" size={22} />
+            <p className="mt-5 text-xs font-bold uppercase tracking-widest text-[#98a2b3]">Location</p>
+            <p className="mt-2 text-sm font-black">Hyderabad, India</p>
           </div>
         </div>
       </section>
+      <aside className="relative mx-auto w-full max-w-[420px]">
+        <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] bg-[#ebe9df]">
+          <Image src={profileImg} alt="Harshil Shah" fill priority sizes="420px" className="object-cover" />
+        </div>
+        <div className="surface-line absolute -bottom-5 left-6 right-6 rounded-2xl p-5">
+          <p className="text-xs font-bold uppercase tracking-widest text-[#98a2b3]">Availability</p>
+          <p className="mt-2 text-sm font-black">Open to opportunities</p>
+        </div>
+      </aside>
     </main>
   );
 };
